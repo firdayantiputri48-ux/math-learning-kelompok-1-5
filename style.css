@@ -339,5 +339,208 @@ footer p + p {
         display: block;
         overflow-x: auto;
         white-space: nowrap;
+        
+/* =================================
+   PERBAIKAN DESAIN MATH LEARNING
+================================= */
+
+header {
+    background: linear-gradient(135deg, #4435a7, #6655d9 55%, #9988fa);
+    padding: 35px 7% 65px;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.brand {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.hero {
+    max-width: 900px;
+    margin: 65px auto 15px;
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(32px, 5vw, 52px);
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero p {
+    color: #eeeaff;
+}
+
+.identity {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    border: 1px solid #ffffff66;
+    border-radius: 15px;
+    background: #ffffff20;
+    color: white;
+}
+
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 22px 50px;
+}
+
+.section-title {
+    margin: 45px 0 25px;
+}
+
+.section-title h2 {
+    color: #4938b5;
+    font-family: 'Poppins', sans-serif;
+}
+
+.grid {
+    gap: 22px;
+}
+
+.topic {
+    padding: 26px;
+    background: white;
+    border: 1px solid #eceaf7;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(61, 48, 130, 0.08);
+    transition: 0.25s ease;
+}
+
+.topic:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(61, 48, 130, 0.14);
+}
+
+.num {
+    background: #eeeaff;
+    color: #6655d9;
+    border-radius: 12px;
+}
+
+.topic h3 {
+    margin: 15px 0 8px;
+    color: #4938b5;
+    font-family: 'Poppins', sans-serif;
+}
+
+.topic p {
+    color: #77758e;
+    margin-bottom: 18px;
+}
+
+button {
+    background: linear-gradient(135deg, #6655d9, #8b7cf6);
+    border-radius: 11px;
+    padding: 12px 18px;
+}
+
+button:hover {
+    background: #4938b5;
+}
+
+.panel {
+    margin: 35px 0 65px;
+    padding: 30px;
+    border: 1px solid #eceaf7;
+    border-radius: 22px;
+    background: white;
+    box-shadow: 0 12px 35px rgba(61, 48, 130, 0.09);
+}
+
+.panel h2,
+.panel h3 {
+    color: #4938b5;
+    font-family: 'Poppins', sans-serif;
+}
+
+.formula {
+    margin: 18px 0;
+    padding: 18px;
+    background: #f1efff;
+    border-left: 5px solid #6655d9;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.example {
+    margin: 18px 0;
+    padding: 18px;
+    background: #f8f7ff;
+    border-radius: 12px;
+}
+
+.quiz {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f8f7ff;
+    border: 1px solid #eceaf7;
+    border-radius: 18px;
+}
+
+.question {
+    padding: 18px 0;
+    border-bottom: 1px solid #eceaf7;
+}
+
+.question label {
+    display: block;
+    margin: 9px 0;
+    padding: 10px 13px;
+    border-radius: 9px;
+    background: white;
+    cursor: pointer;
+}
+
+.question label:hover {
+    background: #eeeaff;
+}
+
+.question input {
+    accent-color: #6655d9;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eeeaff;
+    border-radius: 12px;
+    color: #4938b5;
+}
+
+#explanations p {
+    margin: 12px 0;
+    padding: 12px;
+    background: #faf9ff;
+    border-radius: 9px;
+}
+
+footer {
+    background: #29234f;
+    color: white;
+    padding: 30px 20px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        margin-top: 40px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .quiz {
+        padding: 15px;
+    }
+}
+
     }
 }
