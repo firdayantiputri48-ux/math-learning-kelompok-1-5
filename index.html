@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATH LEARNING - UNIAS</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- MathJax untuk menampilkan rumus matematika -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                displayMath: [['\\[', '\\]']]
+            },
+            options: {
+                skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+            }
+        };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">MATH LEARNING</div>
+            <p class="tagline">Media Pembelajaran Matematika</p>
+            <h1>Belajar Matematika Lebih Mudah</h1>
+            <p class="identitas">Putri Firdayanti Ndruru</p>
+            <p>Universitas Nias (UNIAS) | Kelompok 1–5</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <span class="label-kecil">SELAMAT DATANG</span>
+            <h2>Selamat Datang di MATH LEARNING</h2>
+            <p>
+                Website pembelajaran matematika untuk membantu mahasiswa
+                memahami konsep, rumus, contoh soal, dan penerapan matematika.
+            </p>
+        </section>
+
+        <section class="daftar-section">
+            <div class="section-heading">
+                <span class="label-kecil">MATERI PEMBELAJARAN</span>
+                <h2>Daftar Materi Matematika</h2>
+                <p>Pilih salah satu materi untuk mulai belajar.</p>
+            </div>
+
+            <div id="materi" class="grid"></div>
+        </section>
+
+        <section id="detail-materi" class="detail-materi"></section>
+    </main>
+
+    <footer>
+        <p>© 2026 MATH LEARNING</p>
+        <p>Universitas Nias (UNIAS)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
