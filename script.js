@@ -1023,17 +1023,60 @@ console.log("Luas:", luas);</code></pre>
 
 const areaMateri = document.getElementById("materi");
 const detailMateri = document.getElementById("detail-materi");
+// ==========================================
+// PROGRES BELAJAR
+// ==========================================
+
+let materiDipelajari = new Set(
+    JSON.parse(localStorage.getItem("materiDipelajari") || "[]")
+);
+
+function perbaruiProgres() {
+    const total = daftarMateri.length;
+    const jumlah = materiDipelajari.size;
+    const persen = (jumlah / total) * 100;
+
+    const jumlahProgres = document.getElementById("jumlah-progres");
+    const barProgres = document.getElementById("bar-progres");
+    const teksProgres = document.getElementById("teks-progres");
+
+    if (jumlahProgres) {
+        jumlahProgres.textContent = `${jumlah}/${total}`;
+    }
+
+    if (barProgres) {
+        barProgres.style.width = `${persen}%`;
+    }
+
+    if (teksProgres) {
+        teksProgres.textContent = jumlah === total
+            ? "Hebat! Semua materi sudah kamu pelajari!"
+            : `Kamu sudah mempelajari ${jumlah} dari ${total} materi.`;
+    }
+}
+
+function tandaiMateriDipelajari(index) {
+    materiDipelajari.add(index);
+    localStorage.setItem(
+        "materiDipelajari",
+        JSON.stringify([...materiDipelajari])
+    );
+
+    perbaruiProgres();
+}
 
 
 // ==========================================
 // MENAMPILKAN DAFTAR MATERI
 // ==========================================
 
-function tampilkanDaftarMateri() {
-    if (!areaMateri) return;
 
+function tampilkanDaftarMateri() {
     areaMateri.innerHTML = daftarMateri.map((materi, index) => `
         <div class="materi-card">
+            ${materiDipelajari.has(index)
+                ? '<span class="status-selesai">✓ Sudah Dipelajari</span>'
+                : ''}
             <h3>${materi.judul}</h3>
             <p>${materi.deskripsi}</p>
             <button onclick="tampilkanMateri(${index})">
@@ -1044,6 +1087,7 @@ function tampilkanDaftarMateri() {
 }
 
 
+
 // ==========================================
 // MENAMPILKAN MATERI DAN KUIS
 // ==========================================
@@ -1051,6 +1095,7 @@ function tampilkanDaftarMateri() {
 function tampilkanMateri(index) {
     const materi = daftarMateri[index];
     if (!materi || !detailMateri) return;
+        tandaiMateriDipelajari(index);
 
     const isiSubmateri = materi.submateri.map((sub, nomor) => `
         <section class="submateri">
@@ -1343,8 +1388,21 @@ if (detailMateri) {
 // MENJALANKAN WEBSITE
 // ==========================================
 
+
 document.addEventListener("DOMContentLoaded", function() {
     tampilkanDaftarMateri();
+    perbaruiProgres();
+
+    if (detailMateri) {
+        detailMateri.style.display = "none";
+    }
+
+    console.log("MATH LEARNING berhasil dijalankan.");
+});
+
+document.addEventListener("DOMContentLoaded", function() {
+    tampilkanDaftarMateri();
+    perbaruiProgres();
 
     if (detailMateri) {
         detailMateri.style.display = "none";
