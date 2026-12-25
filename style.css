@@ -1136,3 +1136,11 @@ mjx-container {
     color: #ffffff !important;
 }
 
+body {
+    background: #08090e !important;
+    color: white !important;
+}
+
+header {
+    background: #171027 !important;
+}
