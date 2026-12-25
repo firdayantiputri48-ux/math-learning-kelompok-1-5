@@ -10,7 +10,8 @@
     --primary-dark: #49318c;
     --secondary: #a78cf0;
     --text: #30264f;
-    --muted: #716987;
+    --muted:
+       #716987;
     --line: rgba(117, 91, 184, .15);
     --glass: rgba(255, 255, 255, .62);
     --glass-border: rgba(255, 255, 255, .88);
@@ -918,3 +919,220 @@ footer p + p {
         transform: scale(1.04);
     }
 }
+
+
+/* =================================
+   BLACK LUXURY - MATH LEARNING UNIAS
+================================= */
+
+body {
+    background:
+        radial-gradient(circle at 15% 10%, rgba(130, 65, 255, 0.20), transparent 30%),
+        radial-gradient(circle at 85% 40%, rgba(0, 190, 255, 0.13), transparent 30%),
+        #08090e !important;
+    color: #f5f5ff !important;
+}
+
+/* HEADER */
+header {
+    background:
+        linear-gradient(135deg, #11111c, #171027, #101c2b) !important;
+    color: #ffffff !important;
+    border-bottom: 1px solid rgba(153, 102, 255, 0.35);
+    box-shadow: 0 10px 40px rgba(112, 55, 255, 0.15);
+}
+
+header h1 {
+    color: #ffffff !important;
+    text-shadow: 0 0 20px rgba(153, 102, 255, 0.5);
+}
+
+.logo {
+    color: #b58aff !important;
+}
+
+.tagline,
+.identitas,
+header p {
+    color: #c7c5d8 !important;
+}
+
+/* BAGIAN SELAMAT DATANG */
+.welcome {
+    background: linear-gradient(145deg, #151521, #10131e) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(153, 102, 255, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+.welcome h2,
+.section-heading h2 {
+    color: #ffffff !important;
+}
+
+.welcome p,
+.section-heading p {
+    color: #c2c2d1 !important;
+}
+
+/* LABEL */
+.label-kecil {
+    color: #b58aff !important;
+    letter-spacing: 2px;
+}
+
+/* TOMBOL */
+.btn-mulai {
+    background: linear-gradient(135deg, #873dff, #4169ff) !important;
+    color: white !important;
+    border: none;
+    box-shadow: 0 0 22px rgba(126, 70, 255, 0.35);
+    transition: 0.3s ease;
+}
+
+.btn-mulai:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px rgba(126, 70, 255, 0.65);
+}
+
+/* KARTU INFORMASI */
+.info-item {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(160, 120, 255, 0.2);
+    border-radius: 16px;
+}
+
+.info-item h3,
+.progres-header h3 {
+    color: #b58aff !important;
+}
+
+.info-item p,
+.progres-belajar p {
+    color: #c4c4d2 !important;
+}
+
+/* PROGRES BELAJAR */
+.progres-belajar {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(0, 190, 255, 0.2);
+    border-radius: 16px;
+}
+
+.progres-track {
+    background: #29283a !important;
+}
+
+#bar-progres {
+    background: linear-gradient(90deg, #873dff, #00cfff) !important;
+    box-shadow: 0 0 15px rgba(0, 207, 255, 0.4);
+}
+
+/* DAFTAR MATERI */
+.daftar-section {
+    color: #ffffff !important;
+}
+
+.section-heading {
+    color: #ffffff !important;
+}
+
+/* KARTU MATERI */
+.grid > div,
+.kartu-materi,
+.materi-card,
+.card-materi {
+    background: linear-gradient(145deg, #191925, #11131d) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(153, 102, 255, 0.22) !important;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+.grid > div:hover,
+.kartu-materi:hover,
+.materi-card:hover,
+.card-materi:hover {
+    transform: translateY(-6px);
+    border-color: #9560ff !important;
+    box-shadow: 0 0 25px rgba(130, 65, 255, 0.25);
+}
+
+/* DETAIL MATERI */
+.detail-materi {
+    color: #eeeeF8 !important;
+}
+
+.detail-materi h2,
+.detail-materi h3,
+.detail-materi h4 {
+    color: #ffffff !important;
+}
+
+.detail-materi p,
+.detail-materi li {
+    color: #d0cfdd !important;
+}
+
+/* KOTAK RUMUS */
+.rumus-math {
+    background: rgba(130, 65, 255, 0.10) !important;
+    border: 1px solid rgba(153, 102, 255, 0.3);
+    color: #e4d5ff !important;
+    border-radius: 12px;
+}
+
+/* CONTOH SOAL */
+.contoh-soal {
+    background: rgba(0, 190, 255, 0.07) !important;
+    border: 1px solid rgba(0, 190, 255, 0.2);
+    color: #eeeeF8 !important;
+    border-radius: 12px;
+}
+
+/* KUIS */
+.quiz-section {
+    background: #151521 !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(153, 102, 255, 0.25);
+    border-radius: 18px;
+}
+
+.quiz-question,
+.quiz-options {
+    color: #eeeeF8 !important;
+}
+
+.quiz-options button {
+    background: #222231 !important;
+    color: #ffffff !important;
+    border: 1px solid #44415c !important;
+    border-radius: 10px;
+}
+
+.quiz-options button:hover {
+    background: #352451 !important;
+    border-color: #a276ff !important;
+}
+
+/* TOMBOL KEMBALI */
+.tombol-kembali {
+    background: linear-gradient(135deg, #873dff, #4169ff) !important;
+    color: white !important;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    background: #08090e !important;
+    color: #a9a8bb !important;
+    border-top: 1px solid rgba(153, 102, 255, 0.25);
+}
+
+/* TEKS MATHJAX */
+mjx-container {
+    color: #ffffff !important;
+}
+
