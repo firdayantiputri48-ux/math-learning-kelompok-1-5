@@ -1182,3 +1182,62 @@ body {
 header {
     background: #171027 !important;
 }
+/* ===== BLACK LUXURY - TOMBOL ===== */
+
+button,
+.btn-mulai,
+.tombol-kembali {
+    background: linear-gradient(135deg, #793cff, #315eff) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(190, 160, 255, .4) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 20px rgba(105, 65, 255, .25);
+    transition: all .3s ease;
+}
+
+button:hover,
+.btn-mulai:hover,
+.tombol-kembali:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(120, 75, 255, .45);
+}
+
+/* ===== JUDUL MATERI ===== */
+
+.section-heading h2,
+.welcome h2,
+.detail-materi h2 {
+    color: #ffffff !important;
+    text-shadow: 0 0 18px rgba(151, 104, 255, .35);
+}
+
+.section-heading p,
+.welcome p {
+    color: #b9b6ca !important;
+}
+
+/* ===== BLACK LUXURY - KUIS ===== */
+
+.quiz-section {
+    background: linear-gradient(145deg, #171326, #0c0d18) !important;
+    border: 1px solid rgba(153, 102, 255, .35) !important;
+    border-radius: 20px !important;
+    color: #ffffff !important;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .35);
+}
+
+.quiz-question {
+    color: #ffffff !important;
+}
+
+.quiz-options button {
+    background: #211c33 !important;
+    color: #ffffff !important;
+    border: 1px solid #494064 !important;
+    border-radius: 10px !important;
+}
+
+.quiz-options button:hover {
+    background: #38265c !important;
+    border-color: #a276ff !important;
+}
