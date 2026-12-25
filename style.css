@@ -1241,3 +1241,39 @@ button:hover,
     background: #38265c !important;
     border-color: #a276ff !important;
 }
+/* ===== BLACK LUXURY GLOBAL OVERRIDE ===== */
+
+body {
+    background: #08090e !important;
+    color: #f5f3ff !important;
+}
+
+main {
+    background: transparent !important;
+}
+
+section,
+.welcome,
+.daftar-section,
+.detail-materi {
+    background: transparent !important;
+    color: #f5f3ff !important;
+}
+
+h1, h2, h3, h4, p, span, label {
+    color: #f5f3ff;
+}
+
+input,
+textarea,
+select {
+    background: #171526 !important;
+    color: white !important;
+    border: 1px solid #514078 !important;
+}
+
+footer {
+    background: #11101b !important;
+    color: #ffffff !important;
+    border-top: 1px solid #493477;
+}
