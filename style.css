@@ -780,7 +780,7 @@ footer p + p {
     box-shadow: 0 12px 25px rgba(118, 87, 214, 0.16);
 }
 
-.info-item h3 {
+info-item h3 {
     color: #7657d6;
     font-size: 27px;
     font-weight: 800;
@@ -1141,7 +1141,44 @@ body {
     background: #08090e !important;
     color: white !important;
 }
+/* ===== BLACK LUXURY - KARTU MATERI ===== */
 
+.grid {
+    gap: 25px !important;
+}
+
+.grid > div,
+.kartu-materi,
+.materi-card,
+.card-materi {
+    background: linear-gradient(
+        145deg,
+        rgba(30, 25, 48, 0.95),
+        rgba(12, 14, 27, 0.97)
+    ) !important;
+
+    border: 1px solid rgba(153, 102, 255, 0.35) !important;
+    border-radius: 22px !important;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    color: #ffffff !important;
+    transition: all 0.35s ease;
+}
+
+.grid > div:hover,
+.kartu-materi:hover,
+.materi-card:hover,
+.card-materi:hover {
+    transform: translateY(-9px);
+    border-color: #9b70ff !important;
+    box-shadow:
+        0 15px 40px rgba(117, 67, 255, 0.22),
+        0 0 20px rgba(59, 130, 246, 0.12);
+}
+
+.grid h3,
+.grid p {
+    color: #f5f3ff !important;
+}
 header {
     background: #171027 !important;
 }
