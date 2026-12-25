@@ -34,13 +34,12 @@ body {
     min-height: 100vh;
     overflow-x: hidden;
     font-family: 'DM Sans', sans-serif;
-    color: var(--text);
+    color: #f5f3ff;
     line-height: 1.7;
     background:
-        radial-gradient(ellipse at 8% 12%, rgba(183,151,255,.38), transparent 32%),
-        radial-gradient(ellipse at 92% 24%, rgba(226,190,255,.38), transparent 30%),
-        radial-gradient(ellipse at 50% 95%, rgba(153,127,239,.22), transparent 38%),
-        linear-gradient(135deg, #f8f4ff, #eee7ff 48%, #faf8ff);
+        radial-gradient(ellipse at 10% 10%, rgba(100,60,180,.22), transparent 35%),
+        radial-gradient(ellipse at 90% 25%, rgba(30,80,180,.18), transparent 35%),
+        linear-gradient(135deg, #050509, #0b0b16 55%, #10091c);
     background-attachment: fixed;
 }
 
