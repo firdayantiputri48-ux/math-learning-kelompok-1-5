@@ -56,15 +56,17 @@ header {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding: 72px 20px 100px;
-    color: #fff;
+    padding: 85px 20px 110px;
+    color: #ffffff;
     text-align: center;
     border-radius: 0 0 40px 40px;
     background:
-        radial-gradient(circle at 14% 18%, rgba(255,255,255,.2), transparent 24%),
-        radial-gradient(circle at 88% 78%, rgba(204,180,255,.24), transparent 27%),
-        linear-gradient(125deg, #292052, #50369b 48%, #8b6de0);
-    box-shadow: 0 24px 65px rgba(52,33,111,.23);
+        radial-gradient(circle at 15% 20%, rgba(139, 92, 246, .30), transparent 30%),
+        radial-gradient(circle at 85% 75%, rgba(59, 130, 246, .25), transparent 30%),
+        linear-gradient(135deg, #050509, #171027 55%, #090d1c);
+    border-bottom: 1px solid rgba(167, 139, 250, .35);
+    box-shadow: 0 20px 70px rgba(91, 33, 182, .25);
+}
 }
 
 header::before,
